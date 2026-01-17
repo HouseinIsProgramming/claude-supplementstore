@@ -1,0 +1,11 @@
+{
+  "name": "code-helper",
+  "version": "1.0.0",
+  "description": "Helpful utilities for code explanation and summarization",
+  "author": {
+    "name": "Claude Supplementstore",
+    "email": "supplementstore@example.com"
+  },
+  "license": "MIT",
+  "keywords": ["code", "explanation", "summary", "utility"]
+}

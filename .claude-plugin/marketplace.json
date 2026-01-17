@@ -1,0 +1,25 @@
+{
+  "name": "claude-supplementstore",
+  "owner": {
+    "name": "Claude Supplementstore",
+    "email": "supplementstore@example.com"
+  },
+  "metadata": {
+    "description": "A collection of supplemental skills and commands for Claude Code",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "code-helper",
+      "source": "./plugins/code-helper",
+      "description": "Helpful utilities for code explanation and summarization",
+      "version": "1.0.0",
+      "author": {
+        "name": "Claude Supplementstore"
+      },
+      "license": "MIT",
+      "tags": ["code", "explanation", "utility"]
+    }
+  ]
+}
